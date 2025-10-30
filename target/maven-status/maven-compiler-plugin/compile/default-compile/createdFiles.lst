@@ -1,0 +1,5 @@
+gui\MainEscuela.class
+Model\Estudiante.class
+Model\Persona.class
+Model\Profesor.class
+Logic\EscuelaLogic.class
